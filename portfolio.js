@@ -68,7 +68,7 @@ import { projects } from './projects-data.js';
             points: [
                 "Developed Smart Project Milestone Management System (SPMMS), an Agile project management system using Java, JSP, Servlets, and MySQL.",
 
-                "Built CareerIQ using Spring Boot, implementing authentication workflows and JWT-based security.",
+                "Building CareerIQ using Spring Boot, implementing authentication workflows and JWT-based security.",
 
                 "Applied MVC architecture, REST API development, and relational database design across software development projects."
             ],

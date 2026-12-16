@@ -28,7 +28,10 @@ export const projects = [
             "MySQL",
             "MVC",
             "DAO",
-            "Agile / Scrum"
+            "Agile / Scrum",
+            "AI Risk Prediction",
+            "Machine Learning",
+            "Gmail API Integration"
         ],
 
         link: "https://github.com/SelanJaya/SPMMS",
@@ -275,12 +278,13 @@ export const projects = [
                 },
                 {
                     name: "Queue-Based Receipt Synchronization Prototype",
-                    description: "Explored queued receipt synchronization and failure handling to improve the processing of POS receipt data. The queue-based approach was prototyped but ultimately not adopted."
+                    description: "Implemented a queue-based synchronization mechanism for POS receipt processing, incorporating asynchronous job execution and failure handling. The prototype was later discontinued in favour of a separate implementation."
                 },
                 {
                     name: "Web Administration and Mobile APIs",
-                    description: "Enhanced existing business modules through Laravel web interfaces and mobile REST API endpoints, including changes to order-related data, station information, and company profile functionality."
-                }
+                    description: "Developed and enhanced multiple business modules, including Station Management, Payment Management, Order Management, and Company Profile Management. Implemented Laravel web administration interfaces and mobile REST API endpoints to support order processing, station information retrieval, and company profile functionality."
+                },
+
             ],
 
             screenshots: [
@@ -316,26 +320,38 @@ export const projects = [
         }
     },
 
+
     {
         id: "tanicart",
-        category: "Industry · E-commerce platform",
+        category: "Industry · E-commerce Platform",
         number: "03",
         name: "TANICART",
         status: "Industry",
         statusClass: "",
 
-        description: "E-commerce platform supporting product, cart, checkout, and payment workflows through web functionality and mobile REST APIs.",
+        description: "E-commerce platform supporting product management, shopping cart operations, checkout, order processing, payment transactions, and customer management across web and mobile interfaces.",
 
         features: [
-            "ToyyibPay payment integration",
-            "Web-based checkout and payment workflows",
-            "Mobile REST API payment processing",
-            "Cart, product, and order-related functionality"
+            "Mobile REST API development for e-commerce operations",
+            "ToyyibPay payment gateway integration",
+            "Cart and product variation management",
+            "Order, refund, and wallet transaction workflows",
+            "Inventory and stock management",
+            "Web-based product management enhancements"
         ],
 
-        contribution: "Implemented and enhanced payment-related functionality across web and mobile API workflows, while contributing to existing e-commerce features.",
+        contribution: "Developed and enhanced backend REST APIs and web administration features across multiple e-commerce modules. Contributed to cart and order management, checkout processing, payment gateway integration, refund and wallet workflows, inventory handling, and database schema enhancements.",
 
-        tags: ["Laravel", "PHP", "REST APIs", "MySQL", "ToyyibPay"],
+        tags: [
+            "Laravel",
+            "PHP",
+            "MySQL",
+            "REST APIs",
+            "Livewire",
+            "Blade",
+            "ToyyibPay",
+            "Git"
+        ],
 
         link: "",
         linkText: "View internship experience ↗",
@@ -343,85 +359,90 @@ export const projects = [
         details: {
             type: "Internship · Industry",
             duration: "3 August 2026 – 18 January 2027",
-            role: "Software engineering intern",
+            role: "Software Engineering Intern",
 
-            overview: "TANICART is an e-commerce platform supporting product browsing, cart management, checkout, and payment operations. My contributions focused on ToyyibPay integration across the web application and mobile REST API workflows.",
+            overview: "TANICART is an e-commerce platform supporting product management, cart operations, checkout, order processing, and payment transactions across web and mobile interfaces. Contributed to backend REST API development and web administration enhancements across multiple business modules, including payment gateway integration, refund processing, wallet management, inventory handling, and database operations.",
 
-            problem: "E-commerce platforms require reliable payment processing across different client interfaces. Payment workflows must coordinate checkout requests, payment records, and transaction responses between the application and external payment services.",
+            problem: "Developing and maintaining an e-commerce platform requires reliable coordination between client interfaces, backend services, database operations, inventory management, and external payment providers. Maintaining consistent transaction records, handling product variations, managing stock changes, and supporting different customer workflows introduces complex application development challenges.",
 
-            objective: "Enhance e-commerce payment functionality by integrating ToyyibPay into web and mobile API workflows while supporting existing commerce operations.",
+            objective: "To develop and enhance e-commerce functionality across web and mobile platforms through backend REST API development, business logic implementation, database enhancements, and third-party payment integration.",
 
-            users: "Customers interacting with the e-commerce platform and administrators managing commerce operations.",
+            users: "Customers using the e-commerce platform and administrators managing products, orders, payments, and business operations.",
 
             responsibilities: [
-                "Implemented ToyyibPay-related payment functionality for web workflows.",
-                "Enhanced mobile REST API payment processing.",
-                "Worked with checkout and order-related application logic.",
-                "Investigated payment integration issues and application responses.",
-                "Contributed to existing product, cart, and commerce functionality."
+                "Developed and enhanced mobile REST API endpoints across multiple e-commerce modules.",
+                "Implemented cart and product variation handling, including variation-level pricing and quantities.",
+                "Enhanced checkout, order processing, and inventory-related business logic.",
+                "Integrated ToyyibPay payment workflows across web and mobile interfaces.",
+                "Implemented refund and wallet-related functionality with supporting database structures.",
+                "Enhanced web administration product management using Laravel Livewire and Blade.",
+                "Modified database schemas, models, and relationships to support evolving business requirements.",
+                "Investigated application issues and maintained existing API functionality."
             ],
 
-            frontend: "Web-based e-commerce interfaces supporting product, cart, checkout, and payment-related workflows.",
+            frontend: "Laravel web administration interfaces using Livewire and Blade, alongside mobile client integrations through REST APIs.",
 
-            backend: "Laravel application logic and REST APIs manage checkout processing, payment-related operations, and transaction data.",
+            backend: "Laravel application logic and REST APIs supporting cart operations, checkout, order management, payments, refunds, wallet transactions, and inventory handling.",
 
-            integrations: "ToyyibPay payment gateway integration across web and mobile API workflows.",
+            integrations: "ToyyibPay payment gateway integration for bill creation, payment callbacks, transaction tracking, and retry-payment workflows. iSMS was present in the OTP delivery system, but personal authorship of that integration is not established by the available Git history.",
 
             stack: {
                 languages: "PHP, JavaScript, SQL",
-                frameworks: "Laravel",
+                frameworks: "Laravel, Livewire",
                 database: "MySQL",
-                apis: "REST APIs, ToyyibPay payment gateway",
-                tools: "Git, Postman, VS Code"
+                apis: "REST APIs, ToyyibPay",
+                tools: "Git, GitHub, Postman, VS Code"
+            },
+
+            architecture: {
+                description: "TANICART web administration and mobile clients communicate with Laravel application logic through web workflows and REST APIs. The application coordinates product, cart, order, payment, refund, wallet, and inventory operations, with MySQL persisting platform data and ToyyibPay handling payment transactions.",
+                frontend: "Laravel web administration interfaces built with Livewire and Blade, alongside mobile client applications.",
+                backend: "Laravel application logic and REST APIs for products, carts, checkout, orders, payments, refunds, wallets, and inventory.",
+                dataApi: "MySQL stores commerce and transaction records; ToyyibPay supports bill creation, payment callbacks, and transaction tracking.",
+                diagramCaption: "Web Administration / Mobile Clients → Laravel Application & REST APIs → MySQL / ToyyibPay"
             },
 
             featureDetails: [
                 {
-                    name: "ToyyibPay Web Payment Integration",
-                    description: "Implemented payment-related functionality within the web application to support checkout and external payment gateway workflows."
+                    name: "Mobile REST API Development",
+                    description: "Developed and enhanced REST API functionality across cart management, product details, company and customer orders, customer profiles, company profiles, operating hours, and OTP verification workflows."
                 },
                 {
-                    name: "ToyyibPay Mobile API Integration",
-                    description: "Enhanced mobile REST API payment workflows to support payment-related operations through mobile clients."
+                    name: "Cart and Product Variation Management",
+                    description: "Enhanced cart and product handling to support product variations, variation-level pricing, quantity management, and associated database structures."
                 },
                 {
-                    name: "Checkout and Order Processing",
-                    description: "Worked with checkout and order-related application logic to support e-commerce transactions and payment processing."
+                    name: "ToyyibPay Payment Integration",
+                    description: "Implemented payment gateway workflows across web and mobile interfaces, including bill creation, callback processing, payment tracking, and retry-payment functionality."
+                },
+                {
+                    name: "Refund and Wallet Management",
+                    description: "Implemented refund and wallet-related functionality, including transaction records, wallet credits, supporting APIs, database models, and stock restoration logic."
+                },
+                {
+                    name: "Order and Inventory Management",
+                    description: "Enhanced order processing, variation-level stock handling, aggregate product stock calculations, customer cancellation requests, and receipt-related functionality."
+                },
+                {
+                    name: "Web Product Management",
+                    description: "Enhanced the web administration product-management workflow through Livewire and Blade, including product detail views and dynamic product variation inputs."
                 }
             ],
 
-            screenshots: [
-                "TANICART web checkout and payment interface",
-                "Mobile API payment workflow"
-            ],
+            challenge: "Maintaining consistency across complex e-commerce workflows involving product variations, cart quantities, inventory updates, payment transactions, refunds, and multiple client interfaces.",
 
-            architecture: {
-                description: "Web and mobile clients interact with Laravel application logic through web workflows and REST APIs. Payment operations communicate with ToyyibPay, while MySQL stores application and transaction-related records.",
+            approach: "Investigated existing application workflows, modified Laravel controllers and services, introduced supporting models and database migrations, and enhanced REST API and web administration functionality.",
 
-                frontend: "Web-based e-commerce interface supporting checkout and payment interactions.",
+            solution: "Extended the platform's e-commerce capabilities through backend API enhancements, payment gateway integration, transaction management, inventory handling, and web administration improvements.",
 
-                backend: "Laravel application services and REST APIs handle checkout and payment-related processing.",
+            learned: "Gained practical experience in Laravel backend development, REST API architecture, payment gateway integration, database schema design, transaction processing, inventory management, and maintaining an existing production-oriented application.",
 
-                dataApi: "MySQL database and ToyyibPay payment gateway integration.",
+            outcome: "Contributed to multiple core e-commerce modules, expanding backend API functionality, payment and refund workflows, inventory handling, and web administration capabilities.",
 
-                diagramCaption: "Web / Mobile Clients → Laravel Application & REST APIs → MySQL / ToyyibPay"
-            },
-
-            challenge: "Coordinating payment-related workflows across web and mobile API interfaces while handling external payment gateway interactions and application responses.",
-
-            approach: "Investigated existing checkout and payment flows, implemented the required gateway-related functionality, and tested API behavior and payment responses.",
-
-            solution: "Enhanced ToyyibPay integration across web and mobile REST API workflows to support e-commerce payment operations.",
-
-            learned: "Gained practical experience with payment gateway integration, REST API development, transaction-related workflows, debugging, and e-commerce application logic.",
-
-            outcome: "Contributed to payment-related functionality across TANICART's web application and mobile API workflows.",
-
-            skills: "Laravel, ToyyibPay, REST APIs, MySQL, payment integration, checkout workflows, debugging, and collaborative development.",
-
-            next: "Further strengthen payment error handling, transaction verification, and automated integration testing."
+            skills: "Laravel, PHP, REST API development, MySQL, Livewire, ToyyibPay, database migrations, transaction management, inventory handling, debugging, and collaborative software development."
         }
     },
+
     {
         id: "careeriq", category: "Full-stack application", number: "04", name: "CareerIQ", status: "In Progress", statusClass: "progress",
         description: "A career-oriented web application built with a Spring Boot backend and React frontend, with a focus on authentication and structured application design.",
@@ -459,6 +480,141 @@ export const projects = [
         link: "",
         linkText: "View Project ↗",
     },
+    // {
+    //     id: "dailydose",
+    //     category: "Full-stack application",
+    //     number: "05",
+    //     name: "DailyDoseAPP",
+    //     status: "Completed",
+    //     statusClass: "completed",
+
+    //     description: "A web-based daily information platform that integrates multiple RESTful APIs to deliver real-time weather updates, motivational advice, news headlines, random jokes, and task management in one centralized application.",
+
+    //     features: [
+    //         "Real-time weather information",
+    //         "Daily motivational advice and news headlines",
+    //         "Random joke generator",
+    //         "To-Do List management",
+    //         "Multiple RESTful API integrations",
+    //         "Responsive user interface",
+    //         "API error handling"
+    //     ],
+
+    //     contribution: "Full-stack development involving Java Servlets, JSP, API integration, MVC architecture, and responsive interface implementation.",
+
+    //     tags: ["Java", "JSP", "Servlets", "JavaBeans", "Bootstrap", "REST API"],
+
+    //     link: "https://github.com/itsRaviiTech/DailyDose",
+    //     linkText: "View repository ↗",
+
+    //     details: {
+    //         type: "Academic / Group Project",
+    //         duration: "Sample dates — replace with actual dates",
+    //         role: "Full-stack developer",
+
+    //         overview: "DailyDoseAPP is a web-based application designed to help users start their day with useful and positive information. It combines weather updates, motivational advice, news headlines, random jokes, and task management through a centralized and interactive platform.",
+
+    //         problem: "Users often need to access multiple platforms to obtain daily information such as weather updates, news, motivational advice, and personal task management.",
+
+    //         objective: "Develop a centralized web application that integrates multiple RESTful APIs and provides users with convenient access to daily information and task management features.",
+
+    //         users: "Users seeking a centralized platform for daily information, motivation, and personal task organization.",
+
+
+    //         responsibilities: [
+    //             "Developed responsive frontend components using HTML, CSS, JavaScript, Bootstrap, JSP, and Servlets",
+    //             "Integrated OpenWeather API to retrieve real-time weather information based on the user's current location",
+    //             "Implemented location search functionality to retrieve weather information for user-specified locations",
+    //             "Used JavaScript Geolocation API to detect the user's current geographic coordinates",
+    //             "Implemented temperature unit conversion between metric and alternative measurement units",
+    //             "Developed interactive weather graphs to visualize temperature, humidity, and wind speed",
+    //             "Integrated external REST APIs for weather, news, advice, and jokes",
+    //             "Implemented dynamic content rendering and error handling for API requests"
+    //         ],
+
+    //         frontend: "JSP, HTML5, CSS3, JavaScript, and Bootstrap were used to build responsive and interactive user interfaces.",
+
+    //         backend: "Java Servlets handled client requests, API communication, and application logic. JavaBeans were used to manage data retrieved from external APIs.",
+
+    //         integrations: "Integrated OpenWeatherMap API, Advice Slip API, GNews API, Joke API, and To-Do List API for dynamic information retrieval and task management.",
+
+    //         stack: {
+    //             languages: "Java, JavaScript, HTML5, CSS3",
+    //             frameworks: "Java Servlet, JSP, Bootstrap",
+    //             database: "Not specified",
+    //             apis: "OpenWeatherMap API, Advice Slip API, GNews API, Joke API, To-Do List API",
+    //             tools: "NetBeans IDE, Apache Tomcat, GitHub"
+    //         },
+
+    //         featureDetails: [
+    //             {
+    //                 name: "Weather Information",
+    //                 description: "Retrieves real-time weather information using the OpenWeatherMap API."
+    //             },
+    //             {
+    //                 name: "Daily Motivational Advice",
+    //                 description: "Displays motivational advice using the Advice Slip API to provide users with positive daily inspiration."
+    //             },
+    //             {
+    //                 name: "News Headlines",
+    //                 description: "Fetches the latest news headlines using the GNews API."
+    //             },
+    //             {
+    //                 name: "Random Joke Generator",
+    //                 description: "Integrates the Joke API to provide random jokes for entertainment."
+    //             },
+    //             {
+    //                 name: "To-Do List Management",
+    //                 description: "Provides task management functionality to help users organize their daily activities."
+    //             },
+    //             {
+    //                 name: "RESTful API Integration",
+    //                 description: "Communicates with multiple external APIs to retrieve and display dynamic content."
+    //             }
+    //         ],
+
+    //         screenshots: [
+    //             "DailyDoseAPP home page",
+    //             "Weather information interface",
+    //             "News headlines interface",
+    //             "To-Do List management interface"
+    //         ],
+
+    //         screenshotImages: ["assets/DailyDose/DailyDose1.png", "assets/DailyDose/DailyDose2.png"],
+
+    //         architecture: {
+    //             sectionTitle: "System architecture",
+    //             description: "DailyDoseAPP follows the Model-View-Controller (MVC) architecture. The client interacts with Java Servlets, which handle requests, communicate with external APIs, and prepare data for JSP-based presentation.",
+
+    //             frontend: "JSP and HTML pages provide the interactive user interface.",
+
+    //             backend: "Java Servlets handle client requests, API communication, and application logic.",
+
+    //             dataApi: "JavaBeans manage API response data, while RESTful APIs provide external information.",
+
+    //             diagramType: "Use case diagram",
+    //             diagramImage: "assets/DailyDose/DD_UseCase.png",
+    //             diagramCaption: "DailyDoseAPP use case diagram showing the user workflows and external API interactions."
+    //         },
+
+    //         challenge: "Integrating multiple external APIs into a single web application while maintaining consistent data presentation and handling unsuccessful API requests.",
+
+    //         approach: "Applied MVC architecture to separate request handling, data management, and presentation. Integrated external APIs through Java Servlets and used JavaBeans to organize retrieved data.",
+
+    //         solution: "Developed a centralized daily information platform that combines weather, motivational advice, news, jokes, and task management with dynamic JSP rendering and API error handling.",
+
+    //         learned: "Gained practical experience in Java web development, Servlet implementation, JSP rendering, RESTful API integration, MVC architecture, backend and frontend communication, and responsive web design.",
+
+    //         outcome: "Successfully developed an academic web application that integrates multiple RESTful APIs and provides several daily information and task management features within a single platform.",
+
+    //         skills: "Java, Java Servlets, JSP, JavaBeans, RESTful API integration, MVC architecture, Java web development, Bootstrap, and frontend-backend integration.",
+
+    //         next: "Potential improvements include user authentication, persistent task storage, enhanced API caching, and additional personalized daily information features."
+    //     }
+    // },
+
+
+
     {
         id: "dailydose",
         category: "Full-stack application",
@@ -467,21 +623,24 @@ export const projects = [
         status: "Completed",
         statusClass: "completed",
 
-        description: "A web-based daily information platform that integrates multiple RESTful APIs to deliver real-time weather updates, motivational advice, news headlines, random jokes, and task management in one centralized application.",
+        description: "A web-based daily information platform integrating multiple RESTful APIs to deliver real-time weather updates, motivational advice, news headlines, random jokes, and task management through a centralized and interactive application.",
 
         features: [
-            "Real-time weather information",
+            "Real-time weather information using OpenWeather API",
+            "Automatic weather detection based on current location",
+            "Weather search by user-specified location",
+            "Temperature unit conversion",
+            "Graphical visualization of temperature, humidity, and wind speed",
             "Daily motivational advice and news headlines",
             "Random joke generator",
             "To-Do List management",
             "Multiple RESTful API integrations",
-            "Responsive user interface",
-            "API error handling"
+            "Responsive user interface"
         ],
 
-        contribution: "Full-stack development involving Java Servlets, JSP, API integration, MVC architecture, and responsive interface implementation.",
+        contribution: "Focused on frontend development and OpenWeather API integration, implementing browser-based geolocation, current-location weather retrieval, location search, temperature unit conversion, and graphical visualization of weather conditions.",
 
-        tags: ["Java", "JSP", "Servlets", "JavaBeans", "Bootstrap", "REST API"],
+        tags: ["Java", "JSP", "Servlets", "JavaBeans", "JavaScript", "Bootstrap", "OpenWeather API", "REST API", "Geolocation API", "Data Visualization"],
 
         link: "https://github.com/itsRaviiTech/DailyDose",
         linkText: "View repository ↗",
@@ -489,70 +648,81 @@ export const projects = [
         details: {
             type: "Academic / Group Project",
             duration: "Sample dates — replace with actual dates",
-            role: "Full-stack developer",
+            role: "Frontend Developer · API Integration",
 
-            overview: "DailyDoseAPP is a web-based application designed to help users start their day with useful and positive information. It combines weather updates, motivational advice, news headlines, random jokes, and task management through a centralized and interactive platform.",
+            overview: "DailyDoseAPP is a web-based daily information platform designed to bring useful information and everyday utilities into one centralized application. It combines real-time weather updates, motivational advice, news headlines, random jokes, and task management through multiple external RESTful APIs. My primary contribution focused on frontend development and interactive weather functionality, particularly location-based weather retrieval and graphical data visualization.",
 
-            problem: "Users often need to access multiple platforms to obtain daily information such as weather updates, news, motivational advice, and personal task management.",
+            problem: "Users often need to access multiple platforms to obtain daily information such as weather updates, news, motivational advice, and personal task management. Providing location-aware weather information also requires coordinating browser geolocation, external API requests, measurement conversions, and dynamic data presentation.",
 
-            objective: "Develop a centralized web application that integrates multiple RESTful APIs and provides users with convenient access to daily information and task management features.",
+            objective: "Develop a centralized web application that integrates multiple RESTful APIs and provides interactive daily information features, with particular emphasis on location-based weather retrieval, temperature conversion, and weather data visualization.",
 
-            users: "Users seeking a centralized platform for daily information, motivation, and personal task organization.",
+            users: "Users seeking a centralized platform for daily information, location-based weather updates, motivation, and personal task organization.",
 
             responsibilities: [
-                "Developed web application components using Java Servlets and JSP",
-                "Integrated external RESTful APIs for weather, news, advice, and jokes",
-                "Implemented dynamic content rendering using JSP and Servlets",
-                "Applied MVC architecture using JavaBeans, JSP, and Servlets",
-                "Developed the To-Do List management functionality",
-                "Implemented error handling for failed API requests",
-                "Designed responsive user interfaces using HTML, CSS, JavaScript, and Bootstrap"
+                "Developed responsive frontend components using HTML, CSS, JavaScript, Bootstrap, JSP, and Servlets.",
+                "Integrated OpenWeather API to retrieve real-time weather information based on the user's current location.",
+                "Implemented location search functionality to retrieve weather information for user-specified locations.",
+                "Used JavaScript Geolocation API to obtain the user's current geographic coordinates.",
+                "Implemented JavaScript-based temperature unit conversion to display weather measurements in different units.",
+                "Developed graphical visualizations to display temperature, humidity, and wind speed.",
+                "Integrated external RESTful APIs for weather, news, motivational advice, and random jokes.",
+                "Implemented dynamic content rendering and error handling for unsuccessful API requests."
             ],
 
-            frontend: "JSP, HTML5, CSS3, JavaScript, and Bootstrap were used to build responsive and interactive user interfaces.",
+            frontend: "HTML5, CSS3, JavaScript, Bootstrap, and JSP were used to build responsive and interactive user interfaces. JavaScript handled browser geolocation, location searches, temperature conversion, and graphical weather visualization.",
 
-            backend: "Java Servlets handled client requests, API communication, and application logic. JavaBeans were used to manage data retrieved from external APIs.",
+            backend: "Java Servlets handled application requests and external API communication, while JavaBeans organized retrieved API response data for JSP-based presentation.",
 
-            integrations: "Integrated OpenWeatherMap API, Advice Slip API, GNews API, Joke API, and To-Do List API for dynamic information retrieval and task management.",
+            integrations: "Integrated OpenWeather API for real-time weather information, Advice Slip API for motivational advice, GNews API for news headlines, Joke API for random jokes, and To-Do List API for task management.",
 
             stack: {
                 languages: "Java, JavaScript, HTML5, CSS3",
-                frameworks: "Java Servlet, JSP, Bootstrap",
-                database: "Not specified",
-                apis: "OpenWeatherMap API, Advice Slip API, GNews API, Joke API, To-Do List API",
+                frameworks: "None",
+                database: "None",
+                apis: "OpenWeather API, JavaScript Geolocation API, Advice Slip API, GNews API, Joke API, To-Do List API",
                 tools: "NetBeans IDE, Apache Tomcat, GitHub"
             },
 
             featureDetails: [
                 {
-                    name: "Weather Information",
-                    description: "Retrieves real-time weather information using the OpenWeatherMap API."
+                    name: "Location-Based Weather Retrieval",
+                    description: "Integrated OpenWeather API with the JavaScript Geolocation API to obtain the user's current geographic coordinates and retrieve real-time weather information based on their location."
+                },
+                {
+                    name: "Weather Location Search",
+                    description: "Implemented location search functionality allowing users to retrieve weather information for manually specified locations."
+                },
+                {
+                    name: "Weather Unit Conversion",
+                    description: "Implemented JavaScript-based temperature conversion to allow users to view weather measurements in different units."
+                },
+                {
+                    name: "Weather Data Visualization",
+                    description: "Developed graphical representations of weather information, displaying temperature, humidity, and wind speed for easier interpretation of weather conditions."
                 },
                 {
                     name: "Daily Motivational Advice",
-                    description: "Displays motivational advice using the Advice Slip API to provide users with positive daily inspiration."
+                    description: "Integrated the Advice Slip API to retrieve and display motivational advice within the application."
                 },
                 {
                     name: "News Headlines",
-                    description: "Fetches the latest news headlines using the GNews API."
+                    description: "Integrated the GNews API to retrieve and display news headlines."
                 },
                 {
                     name: "Random Joke Generator",
-                    description: "Integrates the Joke API to provide random jokes for entertainment."
+                    description: "Integrated the Joke API to retrieve random jokes for entertainment."
                 },
                 {
                     name: "To-Do List Management",
-                    description: "Provides task management functionality to help users organize their daily activities."
-                },
-                {
-                    name: "RESTful API Integration",
-                    description: "Communicates with multiple external APIs to retrieve and display dynamic content."
+                    description: "Implemented task management functionality to help users organize their daily activities."
                 }
             ],
 
             screenshots: [
                 "DailyDoseAPP home page",
                 "Weather information interface",
+                "Location-based weather search",
+                "Weather data visualization",
                 "News headlines interface",
                 "To-Do List management interface"
             ],
@@ -561,34 +731,36 @@ export const projects = [
 
             architecture: {
                 sectionTitle: "System architecture",
-                description: "DailyDoseAPP follows the Model-View-Controller (MVC) architecture. The client interacts with Java Servlets, which handle requests, communicate with external APIs, and prepare data for JSP-based presentation.",
+                description: "DailyDoseAPP follows the Model-View-Controller (MVC) architecture. The client interacts with Java Servlets, which handle requests, communicate with external APIs, and prepare data for JSP-based presentation. JavaScript manages client-side interactions, including geolocation, location searches, temperature conversion, and weather visualization.",
 
-                frontend: "JSP and HTML pages provide the interactive user interface.",
+                frontend: "HTML5, CSS3, JavaScript, and Bootstrap provide responsive user interfaces and interactive client-side functionality, including geolocation, location search, temperature conversion, and weather data visualization.",
 
-                backend: "Java Servlets handle client requests, API communication, and application logic.",
+                backend: "Not applicable. The project primarily focuses on frontend development and client-side integration with external REST APIs.",
 
-                dataApi: "JavaBeans manage API response data, while RESTful APIs provide external information.",
+                dataApi: "External RESTful APIs provide weather, news, motivational advice, jokes, and task management information. The JavaScript Geolocation API provides geographic coordinates for current-location weather retrieval.",
 
                 diagramType: "Use case diagram",
                 diagramImage: "assets/DailyDose/DD_UseCase.png",
-                diagramCaption: "DailyDoseAPP use case diagram showing the user workflows and external API interactions."
+                diagramCaption: "DailyDoseAPP use case diagram showing user workflows and external API interactions."
             },
 
-            challenge: "Integrating multiple external APIs into a single web application while maintaining consistent data presentation and handling unsuccessful API requests.",
+            challenge: "Implementing location-aware weather functionality required coordinating browser geolocation, external API requests, and dynamic interface updates. Additional challenges included supporting manual location searches, converting temperature measurements, and presenting temperature, humidity, and wind speed through graphical visualizations.",
 
-            approach: "Applied MVC architecture to separate request handling, data management, and presentation. Integrated external APIs through Java Servlets and used JavaBeans to organize retrieved data.",
+            approach: "Integrated the OpenWeather API with JavaScript Geolocation to retrieve weather information using the user's current coordinates. Implemented manual location searches, JavaScript-based temperature conversion, and graphical weather representations. Used Java Servlets and JavaBeans to support API communication and organize retrieved data for JSP rendering.",
 
-            solution: "Developed a centralized daily information platform that combines weather, motivational advice, news, jokes, and task management with dynamic JSP rendering and API error handling.",
+            solution: "Developed interactive weather functionality supporting automatic current-location detection, manual location searches, temperature unit conversion, and graphical visualization of weather conditions. Combined these capabilities with additional API-powered features for daily information and task management.",
 
-            learned: "Gained practical experience in Java web development, Servlet implementation, JSP rendering, RESTful API integration, MVC architecture, backend and frontend communication, and responsive web design.",
+            learned: "Gained practical experience in frontend development, JavaScript geolocation, external REST API integration, asynchronous data retrieval, weather data visualization, measurement conversion, Java Servlets, JSP rendering, MVC architecture, and responsive web design.",
 
-            outcome: "Successfully developed an academic web application that integrates multiple RESTful APIs and provides several daily information and task management features within a single platform.",
+            outcome: "Successfully contributed to an interactive daily information platform featuring location-aware weather retrieval, manual location searches, temperature conversion, and graphical weather visualization alongside multiple external API-powered features.",
 
-            skills: "Java, Java Servlets, JSP, JavaBeans, RESTful API integration, MVC architecture, Java web development, Bootstrap, and frontend-backend integration.",
+            skills: "JavaScript, Java, JSP, Java Servlets, JavaBeans, OpenWeather API, Geolocation API, REST API integration, data visualization, Bootstrap, HTML5, CSS3, MVC architecture, and frontend-backend integration.",
 
-            next: "Potential improvements include user authentication, persistent task storage, enhanced API caching, and additional personalized daily information features."
+            next: "Potential improvements include weather forecast visualization, historical weather trends, improved geolocation error handling, API response caching, and personalized weather preferences."
         }
     },
+
+
 
     {
         id: "Risk Prediction ML",
